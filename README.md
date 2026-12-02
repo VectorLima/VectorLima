@@ -15,4 +15,4 @@ Na OKN, participei de mais de 30 projetos. Trabalhei com React, Vue.js, Next.js,
 
 Estudo Engenharia de Software na Descomplica. Sou técnico em Informática pela ETEC e participei do Start Tech, programa da TOTVS com a FIAP. Também estudo automação com Python, engenharia de prompts e chatbots com RAG.
 
-[Portfólio](https://vectorlima.github.io/VectorLima/) · [LinkedIn](https://www.linkedin.com/in/victor-costa-lima/)
+[Portfólio](https://vectorlima.github.io) · [LinkedIn](https://www.linkedin.com/in/victor-costa-lima/)
