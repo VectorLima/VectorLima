@@ -1,47 +1,18 @@
 # Victor Costa Lima
 
-### Front-end Developer
+Sou desenvolvedor full stack pleno. Trabalho com portais editoriais e aplicações web, da implementação de interfaces à integração de serviços e à otimização de páginas em produção.
 
-I build web interfaces and digital experiences with a focus on clean code, usability and performance.
+Na OKN, participei de mais de 30 projetos. Trabalhei com React, Vue.js, Next.js, JavaScript, PHP e WordPress. Também apoiei a integração de novos colaboradores, investiguei regressões e validei releases em homologação. Uso Codex, Claude e Gemini para explorar soluções e revisar código.
 
-My main stack includes **HTML, CSS, JavaScript, PHP and WordPress**. I'm also exploring **Python and Artificial Intelligence**, expanding my knowledge beyond front-end development.
+## Projetos
 
----
+- **A Cidade ON** — tema WordPress EPTV, integrações via API REST e melhorias de Core Web Vitals.
+- **Quatro Cinco Um** — páginas e funcionalidades editoriais, refatoração e performance.
+- **Revista Fórum** — criação e evolução de interfaces responsivas.
+- **Vida Simples** — páginas, componentes, integrações e manutenção contínua da plataforma editorial.
 
-## About
+## Formação
 
-I'm a Front-end Developer focused on building modern and maintainable web applications.
+Estudo Engenharia de Software na Descomplica. Sou técnico em Informática pela ETEC e participei do Start Tech, programa da TOTVS com a FIAP. Também estudo automação com Python, engenharia de prompts e chatbots com RAG.
 
-I have experience developing websites and interfaces using PHP, WordPress, HTML, CSS and JavaScript, working across different stages of development — from interface implementation to integration and deployment.
-
-Currently, I'm expanding my skills in Python and Artificial Intelligence, while continuing to improve my knowledge of web development and software engineering.
-
----
-
-## Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,python,docker,git,github&perline=9" />
-</p>
-
----
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VectorLima&theme=github-compact&hide_border=true" width="95%" />
-</p>
-
----
-
-
-## Contact
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/victor-costa-lima/">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/VectorLima">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+[Portfólio](https://vectorlima.github.io/VectorLima/) · [LinkedIn](https://www.linkedin.com/in/victor-costa-lima/)
